@@ -48,7 +48,7 @@
   --all-bg-93: #222e;
   --all-b-sh: light-dark(#3336, #ccc6);
 }
-.vpCssPc > [class*="vp-"].all-c8 {/*8~> Чёрный Корекция цвета */
+.vpCssP > [class*="vp-"].all-c8 {/*8~> Чёрный Корекция цвета */
   --all-C: light-dark(#ddd, #ccc);
 }
 /* ✦ --all- .all-c.. Цвета ✦ *//* #endregion */
