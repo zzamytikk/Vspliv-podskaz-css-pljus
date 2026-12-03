@@ -33,15 +33,16 @@
 <body><div id="M"><div></div></div>
   <!-- <header><nav></nav></header> -->
   <main>
-    <fieldset class="all-c1 v-BG0" style="--zHid: 6ex;" zhid="1">
+    
+    <fieldset class="all-c1 v-BG0" style="--zHid: 6ex;" zhid="0">
     <legend>Разные варианты открытия</legend><button zhidb><p><s></s></p></button>
     <div>
       <div class="vpCssP"><button>Много текста</button><div class="vp-R">Пример много текста! Пример много текста!Пример много текста!Пример много текста!Пример много текста!Пример много текста!Пример много текста!</div></div>
       
-      Подсказка<div class="vpCssP">
-        <button>ТУТ!</button> &lt;-- вот
+      Подсказка <div class="vpCssP">
+        <button>ТУТ!</button>
         <div class="vp-B"><b>Она самая</b> проверка <font color="red">font color red</font></div>
-      </div>!
+      </div> &lt;-- вот!
     </div></fieldset>
     
     <h4 class="hr-n1 hr-L all-c0"><b>Презентация:</b></h4>
@@ -71,6 +72,9 @@
         left: unset;
         right: unset;
       }
+      .vpPOK .vpCssP:hover > :is(.vp-R, .vp-L, .vp-T, .vp-B) {/* Стоп */
+        transform: unset;
+      }
     </style>
     <!-- ✂ Цветовой набор -->
     <div class="ram-n1-1 ram-V1-1X vpPOK">
@@ -99,7 +103,7 @@
       С возможностью отображения <u class="u-n0 all-c1">HTML кодов</u> в подсказке.
     </div></div>
 
-    <h4 class="hr-n1 hr-L" style="--hr-lin: var(--Ct)"><b>Добавим (html, css) подсказку:</b></h4>
+    <h4 class="hr-n1 hr-L" style="--hr-Ct: var(--Ct)"><b>Добавим (html, css) подсказку:</b></h4>
     <p>Для создания подсказки в HTML добавим к нужному элементу пользовательский атрибут <span class="cod-scb">data-t = </span><span class="cod-atr">"Текст подсказки"</span> с текстом подсказки.</p>
     <p>Для выбора <u class="u-n0 all-c1">стороны появления</u> подсказки добавим в атрибут <span class="cod-scb">class</span>:</p>
     <!-- ✂ Стороны поивления -->
